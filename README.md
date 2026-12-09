@@ -2,9 +2,9 @@
   <img src="./assets/banner.svg" alt="Hi, I'm Sandy. Computer science at UC San Diego" width="100%" />
 </p>
 
-<!-- TODO: the Website and Resume buttons below link to "#" (nowhere) for now. Put the real links in, then delete this comment. -->
+<!-- TODO: the Resume button below links to "#" (nowhere) for now. Put the real link in, then delete this comment. -->
 <p align="center">
-  <a href="#"><img src="./assets/btn-website.svg" height="28" alt="Website" /></a>
+  <a href="https://sandyyin.me"><img src="./assets/btn-website.svg" height="28" alt="Website" /></a>
   <a href="#"><img src="./assets/btn-resume.svg" height="28" alt="Resume" /></a>
   <a href="https://www.linkedin.com/in/shengzhe-yin-016720321/"><img src="./assets/btn-linkedin.svg" height="28" alt="LinkedIn" /></a>
   <a href="mailto:sandy07.yin@gmail.com"><img src="./assets/btn-email.svg" height="28" alt="Email" /></a>
